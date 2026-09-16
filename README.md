@@ -95,6 +95,7 @@
 | **Uzbek Morphological Analyser** | Morphology analyzer based on affixes (stemmer + lemmatizer) | [GitHub](https://github.com/topics/morphological-analyser?q=uzbek) |
 | **uzbek-tokenizers** | Various NLTK-based tokenizers for Uzbek | [GitHub](https://github.com/coppercitylabs/uzbek-tokenizers) |
 | **Tahrirchi** | Spell-checker keyboard for Android (Uzbek); FST-based morphology in C++ | [GitHub](https://github.com/topics/uzbek) |
+| **Elasticsearch Uzbek Analyzer** | Elasticsearch analysis plugin: Latin, Cyrillic and Perso-Arabic spellings fold to one search key, and inflected words reduce to their stem | [GitHub](https://github.com/TocharianOU/elastic-uzbek-analyzer) |
 | **HuggingFace Transformers** | General NLP library with support for Uzbek models | [GitHub](https://github.com/huggingface/transformers) |
 
 ---
