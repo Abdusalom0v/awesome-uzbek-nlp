@@ -96,6 +96,7 @@
 | **uzbek-tokenizers** | Various NLTK-based tokenizers for Uzbek | [GitHub](https://github.com/coppercitylabs/uzbek-tokenizers) |
 | **Tahrirchi** | Spell-checker keyboard for Android (Uzbek); FST-based morphology in C++ | [GitHub](https://github.com/topics/uzbek) |
 | **HuggingFace Transformers** | General NLP library with support for Uzbek models | [GitHub](https://github.com/huggingface/transformers) |
+| **UzMatch** | Search Uzbek Latin and Cyrillic text in Python and return matches with their original spelling and character offsets | [GitHub](https://github.com/ravshanbek-ds/uzmatch) |
 
 ---
 
