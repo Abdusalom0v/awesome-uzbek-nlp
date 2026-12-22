@@ -53,7 +53,7 @@
 | [Uzbek NER Dataset](https://pubmed.ncbi.nlm.nih.gov/38708296/) | Named Entity Recognition | Comprehensive NER dataset (2024, Data in Brief journal) |
 | [Uzbek-Kazakh Parallel Corpus](https://www.sciencedirect.com/science/article/pii/S2352340924001653) | Machine Translation | Uzbek↔Kazakh parallel texts on HuggingFace |
 | [Aspect-Based Sentiment (Uzbek)](https://huggingface.co/datasets/Sanatbek/aspect-based-sentiment-analysis-uzbek) | Sentiment Analysis | Aspect-level sentiment dataset for Uzbek |
-| [Universal Dependencies (Uzbek)](https://universaldependencies.org/) | POS Tagging / Dependency Parsing | Uzbek treebank |
+| [Universal Dependencies (Uzbek)](https://universaldependencies.org/treebanks/uz_uzudt/) | POS Tagging / Dependency Parsing | UzUDT, a manually annotated Uzbek treebank with lemmas and morphological features |
 
 ---
 
